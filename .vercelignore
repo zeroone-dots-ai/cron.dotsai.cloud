@@ -9,3 +9,9 @@ __pycache__
 .env.local
 .env.*.local
 .DS_Store
+node_modules/
+.next/
+.vercel/
+.env.local
+env.local
+logs/
