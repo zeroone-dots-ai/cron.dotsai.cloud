@@ -83,3 +83,4 @@ temp/
 # Backups
 *.backup
 *.backup.*
+.axon/kuzu
